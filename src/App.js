@@ -1,24 +1,27 @@
 import logo from './logo.svg';
 import './App.css';
+import Time from './components/ex1';
+import App2 from './components/ex2';
+import React from 'react';
+import UserList from './components/UserList';
+import App1 from './context/UserContext.jsx';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        <Time />
+        <App2 />
+        <UserList />
+        <div>
+          <h1>TP - Appel API avec useEffect</h1> <UserList />
+        </div>
+        <App1/>
+
       </header>
     </div>
+
   );
 }
 
